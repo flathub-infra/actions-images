@@ -13,8 +13,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  TEST_APPID: io.github.herve4m.Length
-  MANIFEST_NAME: io.github.herve4m.Length.yaml
+  TEST_APPID: org.gnome.Sudoku
+  MANIFEST_NAME: org.gnome.Sudoku.json
 
 jobs:
   actions_tagged:
